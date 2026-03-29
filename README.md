@@ -9,6 +9,9 @@
 > A comprehensive collection of Cisco Packet Tracer labs covering switching, routing, security, and WAN protocols. 
 > These labs serve as practical documentation for the CCNA course concepts.
 
+Don't forget to star ⭐ this repository.
+
+
 ## 🎓 About This Project
 
 This repository contains practical networking scenarios simulated in **Cisco Packet Tracer**. Each folder/lab includes:
